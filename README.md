@@ -85,6 +85,10 @@ NL2SQL/
 
 Amazon product listings with ~1,350 products and ~11,500 reviews across 7 categories (Electronics, Clothing, Books, etc.). Prices cleaned from ₹ strings, ratings normalized, reviews expanded into individual rows.
 
+**Source:** [Amazon Sales Dataset on Kaggle](https://www.kaggle.com/datasets/karkavelrajaj/amazon-sales-dataset)
+
+Download the CSV and place it at `data/amazon.csv`, then run `python database/load_amazon.py` to load it into MySQL.
+
 Sample questions you can ask:
 - "Which category has the highest average rating?"
 - "Top 10 most discounted products"
